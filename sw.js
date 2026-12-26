@@ -1,4 +1,4 @@
-const C='egunargi-2',F=["./", "index.html", "manifest.webmanifest", "imbue.woff2", "figtree.woff2", "horma.webp", "horma-iluna.webp", "lorea.webp?v=2", "lausoa.webp", "itzala.webp", "ale.png?v=2", "icono-180.png", "icono-192.png", "icono-512.png", "icono-maskable-512.png"];
+const C='egunargi-3',F=["./", "index.html", "manifest.webmanifest", "imbue.woff2", "figtree.woff2", "horma.webp", "horma-iluna.webp", "lorea.webp?v=3", "lausoa.webp", "itzala.webp", "ale.png?v=3", "icono-180.png?v=3", "icono-192.png?v=3", "icono-512.png?v=3", "icono-maskable-512.png?v=3"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>/^(cuatri|egunargi)-/.test(x)&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // sarearekin bertsio berria (gehienez 2,5 s itxaronda); sarerik gabe, gordetakoa
